@@ -1,0 +1,1 @@
+"""BlockBlastAssistant - Paquete principal."""

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.obj
+*.exp
+*.lib
+config.json
+stats.json
+*.png
+*.jpg
